@@ -1,0 +1,11 @@
+{
+  "name": "ebtnearby-markets",
+  "private": true,
+  "type": "module",
+  "description": "USDA farmers market directory details matched to SNAP retailers, for EBTNearby. No dependencies.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "markets": "node scripts/markets.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}

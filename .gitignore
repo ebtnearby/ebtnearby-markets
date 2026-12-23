@@ -1,0 +1,6 @@
+# Downloads and outputs are never committed: outputs are published as release assets.
+.cache/
+out/
+node_modules/
+.DS_Store
+*.log
